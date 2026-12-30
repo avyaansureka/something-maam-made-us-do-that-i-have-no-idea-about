@@ -37,9 +37,6 @@ input.onPinPressed(TouchPin.P2, function () {
     basic.showIcon(IconNames.Pitchfork)
     basic.showString("AVYAAN SUREKA IS THE BEST")
 })
-input.onButtonPressed(Button.AB, function () {
-	
-})
 input.onButtonPressed(Button.B, function () {
     music.play(music.stringPlayable("B B A A A G G G ", 120), music.PlaybackMode.UntilDone)
     basic.showNumber(579087)
